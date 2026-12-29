@@ -57,6 +57,13 @@ ul.task-list li input[type="checkbox"] {
 <link href="project_files/libs/quarto-contrib/page-code-1.0.0/page-code.css" rel="stylesheet">
 
 
+<style>
+@media (min-width: 768px) {
+  #results { overflow-y: auto !important; }
+  #results > .bslib-grid { grid-template-rows: max-content minmax(300px, 1fr) minmax(200px, auto) max-content !important; height: auto !important; min-height: 100%; flex: 1 0 auto !important; }
+  .bslib-value-box { min-height: max-content !important; }
+}
+</style>
 </head>
 
 <body class="quarto-dashboard dashboard-fill fullcontent quarto-light">
@@ -302,7 +309,7 @@ grid-auto-rows: minmax(0, 1fr);">
 Answer
 </span></div></div>
 <div class="card-body html-fill-item html-fill-container">
-<p><strong>Yes.</strong> With the exact same 2024 votes, Democrats win 46 of 52 seats on the AB 604 map, compared with 43 on the 2024 map. The efficiency gap goes from 9.2% to 17.9%, and the mean-median score from 1.5 to -2.8 points (positive = favors Democrats). Since the voters are held fixed, the change comes from the district lines. The presidential vote shows the same direction.</p>
+<p><strong>Yes.</strong> With the exact same 2024 votes, Democrats win 46 of 52 seats on the AB 604 map, compared with 43 on the 2024 map. The efficiency gap goes from 9.2% to 17.9% (positive = favors Democrats). The mean-median score moved the other way, from 1.5 to -2.8 points, so the measures don’t all agree. Since the voters are held fixed, the change comes from the district lines. The presidential vote shows the same direction.</p>
 <p><strong>Caveats:</strong> 2026 voters, turnout, and candidates will differ from 2024. Five 2024 races weren’t D vs R (CD 12, 16, 34 were D vs D; CD 20 was R vs R; CD 37 was D vs independent), so those precincts carry one-party votes into new districts. Votes are spread by where registered voters live. About 7,600 votes are missing from the precinct file.</p>
 </div>
 <bslib-tooltip placement="auto" bsoptions="[]" data-require-bs-version="5" data-require-bs-caller="tooltip()">
