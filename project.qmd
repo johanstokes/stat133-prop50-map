@@ -2,6 +2,15 @@
 title: "Did Prop 50 Tilt California's House Map?"
 author: Johan Stokes
 format: dashboard
+include-in-header:
+  - text: |
+      <style>
+      @media (min-width: 768px) {
+        #results { overflow-y: auto !important; }
+        #results > .bslib-grid { grid-template-rows: max-content minmax(300px, 1fr) minmax(200px, auto) max-content !important; height: auto !important; min-height: 100%; flex: 1 0 auto !important; }
+        .bslib-value-box { min-height: max-content !important; }
+      }
+      </style>
 ---
 
 <!--
@@ -440,9 +449,10 @@ kable(pres_comparison, digits = 3)
 **Yes.** With the exact same 2024 votes, Democrats win
 `r stats_ab604$dem_seats` of 52 seats on the AB 604 map, compared with
 `r stats_2024$dem_seats` on the 2024 map. The efficiency gap goes from
-`r round(100 * stats_2024$eff_gap, 1)`% to `r round(100 * stats_ab604$eff_gap, 1)`%,
-and the mean-median score from `r round(100 * stats_2024$mean_median, 1)` to
-`r round(100 * stats_ab604$mean_median, 1)` points (positive = favors Democrats).
+`r round(100 * stats_2024$eff_gap, 1)`% to `r round(100 * stats_ab604$eff_gap, 1)`% (positive = favors Democrats).
+The mean-median score moved the other way, from
+`r round(100 * stats_2024$mean_median, 1)` to
+`r round(100 * stats_ab604$mean_median, 1)` points, so the measures don't all agree.
 Since the voters are held fixed, the change comes from the district lines.
 The presidential vote shows the same direction.
 
